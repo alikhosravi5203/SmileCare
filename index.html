@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>کلینیک دندانپزشکی SmileCare | لبخند سالم، اعتماد به نفس بیشتر</title>
+<meta name="description" content="کلینیک دندانپزشکی لوکس SmileCare؛ ارائه خدمات ایمپلنت، ارتودنسی، لمینت، کامپوزیت و سفید کردن دندان با جدیدترین تجهیزات و پزشکان متخصص. رزرو آنلاین نوبت." />
+<meta name="keywords" content="دندانپزشکی, ایمپلنت دندان, ارتودنسی, لمینت دندان, کلینیک دندانپزشکی, سفید کردن دندان, دندانپزشک متخصص" />
+<meta name="author" content="SmileCare Dental Clinic" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.smilecare-clinic.example/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="کلینیک دندانپزشکی SmileCare | لبخند سالم، اعتماد به نفس بیشتر" />
+<meta property="og:description" content="ارائه خدمات تخصصی دندانپزشکی با کیفیت بین‌المللی؛ ایمپلنت، ارتودنسی، لمینت و سفید کردن دندان. همین حالا نوبت آنلاین رزرو کنید." />
+<meta property="og:url" content="https://www.smilecare-clinic.example/" />
+<meta property="og:locale" content="fa_IR" />
+<meta property="og:site_name" content="SmileCare Dental Clinic" />
+<meta property="og:image" content="https://www.smilecare-clinic.example/assets/images/og-cover.jpg" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="کلینیک دندانپزشکی SmileCare" />
+<meta name="twitter:description" content="لبخند سالم، اعتماد به نفس بیشتر. رزرو آنلاین نوبت دندانپزشکی." />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232563EB'/%3E%3Cpath d='M18 30c3 8 8 12 14 12s11-4 14-12' stroke='%23fff' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+<link rel="stylesheet" href="style.css" />
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "SmileCare Dental Clinic",
+  "image": "https://www.smilecare-clinic.example/assets/images/clinic-cover.jpg",
+  "description": "کلینیک دندانپزشکی لوکس با خدمات ایمپلنت، ارتودنسی، لمینت، کامپوزیت، جرم‌گیری و سفید کردن دندان.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "خیابان ولیعصر، نرسیده به میدان ونک",
+    "addressLocality": "تهران",
+    "addressCountry": "IR"
+  },
+  "telephone": "+98-21-12345678",
+  "priceRange": "$$$",
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday","Monday","Tuesday","Wednesday"], "opens": "09:00", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "18:00" }
+  ],
+  "sameAs": [
+    "https://instagram.com/smilecare.clinic",
+    "https://t.me/smilecare_clinic"
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ===================== Loading Screen ===================== -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <div class="loader-mark">
+      <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="40" cy="40" r="37" stroke="#E2E8F0" stroke-width="3"/>
+        <path class="smile-path" d="M16 36c5 14 14 21 24 21s19-7 24-21" stroke="#2563EB" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+    <span class="loader-text">SmileCare در حال بارگذاری…</span>
+  </div>
+</div>
+
+<!-- ===================== Scroll Progress ===================== -->
+<div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-bar" id="scrollProgressBar"></div></div>
+
+<!-- ===================== Header ===================== -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="brand" aria-label="بازگشت به صفحه اصلی SmileCare">
+      <span class="brand-mark">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="24" cy="24" r="24" fill="#2563EB"/>
+          <circle cx="24" cy="24" r="24" fill="url(#hgrad)" fill-opacity="0.55"/>
+          <path d="M11 22c3 9 8.5 13 13 13s10-4 13-13" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <defs>
+            <linearGradient id="hgrad" x1="0" y1="0" x2="48" y2="48">
+              <stop stop-color="#2563EB"/><stop offset="1" stop-color="#06B6D4"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="brand-name">
+        SmileCare
+        <span class="en">DENTAL CLINIC</span>
+      </span>
+    </a>
+
+    <nav aria-label="منوی اصلی">
+      <ul class="nav-list" id="navList">
+        <li><a href="#home" class="active">صفحه اصلی</a></li>
+        <li><a href="#services">خدمات</a></li>
+        <li><a href="#doctors">پزشکان</a></li>
+        <li><a href="#gallery">گالری</a></li>
+        <li><a href="#pricing">تعرفه‌ها</a></li>
+        <li><a href="#contact">تماس با ما</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-cta">
+      <a href="#booking" class="btn btn-primary" data-ripple>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v4M16 2v4M3.5 9h17M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>
+        رزرو آنلاین
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="باز کردن منو" aria-expanded="false" aria-controls="navList">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="home">
+
+  <!-- ===================== Hero ===================== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+          کلینیک دندانپزشکی لوکس
+        </span>
+        <h1 class="hero-title">لبخند سالم،<br><span>اعتماد به نفس بیشتر</span></h1>
+        <p class="hero-desc">
+          در SmileCare با ترکیبی از دانش تخصصی، جدیدترین تجهیزات دیجیتال دندانپزشکی و محیطی آرام،
+          تجربه‌ای متفاوت از درمان دندان را برای شما می‌سازیم؛ نتیجه‌ای که هم سلامت دهان و هم لبخند شما را دگرگون می‌کند.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-primary" data-ripple>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v4M16 2v4M3.5 9h17M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/></svg>
+            رزرو نوبت
+          </a>
+          <a href="#services" class="btn btn-ghost" data-ripple>
+            مشاهده خدمات
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="hero-trust-item"><strong>۸۰۰۰+</strong><span>مراجعه‌کننده راضی</span></div>
+          <div class="hero-trust-item"><strong>۱۵</strong><span>سال سابقه درخشان</span></div>
+          <div class="hero-trust-item"><strong>۹۸٪</strong><span>رضایت بیماران</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-visual-frame">
+          <svg viewBox="0 0 480 540" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="تصویر فضای مدرن کلینیک دندانپزشکی و دندانپزشک حرفه‌ای">
+            <defs>
+              <linearGradient id="heroBg" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#EAF2FF"/><stop offset="1" stop-color="#E0FBFF"/>
+              </linearGradient>
+              <linearGradient id="heroCoat" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EAF1FB"/>
+              </linearGradient>
+            </defs>
+            <rect width="480" height="540" fill="url(#heroBg)"/>
+            <circle cx="380" cy="90" r="120" fill="#2563EB" opacity="0.08"/>
+            <circle cx="60" cy="470" r="100" fill="#06B6D4" opacity="0.1"/>
+            <!-- chair -->
+            <rect x="120" y="430" width="240" height="22" rx="11" fill="#CBD5E1"/>
+            <rect x="150" y="330" width="60" height="110" rx="20" fill="#2563EB"/>
+            <rect x="210" y="300" width="140" height="60" rx="22" fill="#3B82F6"/>
+            <!-- doctor figure -->
+            <g>
+              <circle cx="300" cy="200" r="46" fill="#FBCFA0"/>
+              <path d="M256 196c0-26 20-46 44-46s44 20 44 46" fill="#1E293B"/>
+              <rect x="240" y="240" width="120" height="150" rx="30" fill="url(#heroCoat)" stroke="#CBD5E1" stroke-width="2"/>
+              <rect x="282" y="248" width="36" height="60" rx="10" fill="#06B6D4" opacity="0.85"/>
+              <circle cx="300" cy="195" r="6" fill="#fff"/>
+              <path d="M286 192a14 14 0 0 0 28 0" stroke="#1E293B" stroke-width="3" fill="none" stroke-linecap="round"/>
+            </g>
+            <!-- tray -->
+            <rect x="80" y="250" width="80" height="14" rx="7" fill="#94A3B8"/>
+            <circle cx="95" cy="257" r="5" fill="#06B6D4"/>
+            <circle cx="115" cy="257" r="5" fill="#2563EB"/>
+            <circle cx="135" cy="257" r="5" fill="#06B6D4"/>
+            <!-- light -->
+            <circle cx="380" cy="230" r="26" fill="#fff" stroke="#CBD5E1" stroke-width="3"/>
+            <circle cx="380" cy="230" r="13" fill="#FDE68A"/>
+          </svg>
+        </div>
+        <div class="hero-float-card card-1">
+          <span class="hero-float-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+          </span>
+          <span><strong>تجهیزات دیجیتال</strong><span>اسکن سه‌بعدی دهان</span></span>
+        </div>
+        <div class="hero-float-card card-2">
+          <span class="hero-float-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5ZM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </span>
+          <span><strong>۱۲ پزشک متخصص</strong><span>تیم حرفه‌ای و باتجربه</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== خدمات ===================== -->
+  <section id="services" class="section-pad">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5ZM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          خدمات کلینیک
+        </span>
+        <h2 class="section-title">طیف کامل درمان‌های <span class="accent-text">دندانپزشکی تخصصی</span></h2>
+        <p class="section-desc">از درمان‌های ترمیمی تا زیبایی، با استانداردهای بین‌المللی و جدیدترین متدهای روز دنیا کنار شما هستیم.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <span class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.2-9.5-9.6C.7 7.8 2.6 4 6.3 4c2.1 0 3.4 1 4.7 2.6C12.3 5 13.6 4 15.7 4 19.4 4 21.3 7.8 19.5 11.4 17 15.8 12 21 12 21Z"/></svg>
+          </span>
+          <h3>ایمپلنت دندان</h3>
+          <p>جایگزینی دائمی و طبیعی برای دندان‌های ازدست‌رفته با مواد بایوکامپتیبل و گارانتی بلندمدت.</p>
+          <a href="#booking" class="learn-more">رزرو مشاوره <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+
+        <article class="service-card reveal reveal-delay-1">
+          <span class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="9" width="16" height="9" rx="2"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>
+          </span>
+          <h3>ارتودنسی</h3>
+          <p>اصلاح دقیق ردیف و فاصله دندان‌ها با براکت‌های فلزی، سرامیکی یا الاینرهای شفاف نامحسوس.</p>
+          <a href="#booking" class="learn-more">رزرو مشاوره <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+
+        <article class="service-card reveal reveal-delay-2">
+          <span class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c4.5 0 8 2.5 8 7 0 5-4 9-8 11-4-2-8-6-8-11 0-4.5 3.5-7 8-7Z"/></svg>
+          </span>
+          <h3>لمینت دندان</h3>
+          <p>روکش‌های نازک سرامیکی برای فرم، رنگ و لبخندی یکدست و کاملاً طبیعی در کوتاه‌ترین زمان.</p>
+          <a href="#booking" class="learn-more">رزرو مشاوره <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+
+        <article class="service-card reveal">
+          <span class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v6m0 0a6 6 0 0 1 6 6c0 3-2 5-6 8-4-3-6-5-6-8a6 6 0 0 1 6-6Z"/></svg>
+          </span>
+          <h3>کامپوزیت</h3>
+          <p>ترمیم سریع پوسیدگی‌ها و شکستگی‌ها با رزین هم‌رنگ دندان، بدون نیاز به تراش زیاد.</p>
+          <a href="#booking" class="learn-more">رزرو مشاوره <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+
+        <article class="service-card reveal reveal-delay-1">
+          <span class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <h3>جرم‌گیری</h3>
+          <p>پاکسازی حرفه‌ای جرم و پلاک با دستگاه‌های اولتراسونیک برای سلامت لثه و جلوگیری از پوسیدگی.</p>
+          <a href="#booking" class="learn-more">رزرو مشاوره <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+
+        <article class="service-card reveal reveal-delay-2">
+          <span class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 3v4M3 5h4M19 13v4M17 15h4"/><path d="m9 9 6 6M14 4l6 6-9.5 9.5a3 3 0 0 1-4.2 0l-1.8-1.8a3 3 0 0 1 0-4.2L14 4Z"/></svg>
+          </span>
+          <h3>سفید کردن دندان</h3>
+          <p>روشن‌سازی چندتُن دندان‌ها در یک جلسه با تکنولوژی بلیچینگ پیشرفته و بی‌خطر.</p>
+          <a href="#booking" class="learn-more">رزرو مشاوره <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="smile-divider" aria-hidden="true">
+    <svg viewBox="0 0 220 30" xmlns="http://www.w3.org/2000/svg" fill="none"><path d="M4 6c14 22 60 22 106 22s92 0 106-22" stroke-width="3" stroke-linecap="round"/></svg>
+  </div>
+
+  <!-- ===================== پزشکان ===================== -->
+  <section id="doctors" class="section-pad">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>
+          تیم درمانی
+        </span>
+        <h2 class="section-title">آشنایی با <span class="accent-text">متخصصان SmileCare</span></h2>
+        <p class="section-desc">تیمی از دندانپزشکان متخصص با سال‌ها تجربه بالینی و آموزش‌دیده در جدیدترین متدهای دندانپزشکی.</p>
+      </div>
+
+      <div class="doctors-grid">
+        <article class="doctor-card reveal">
+          <div class="doctor-photo">
+            <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="پرتره دکتر آرمان رادمنش">
+              <rect width="300" height="320" fill="#EAF2FF"/>
+              <circle cx="150" cy="120" r="58" fill="#F4C9A0"/>
+              <path d="M96 118c0-32 24-58 54-58s54 26 54 58" fill="#27272A"/>
+              <rect x="80" y="200" width="140" height="120" rx="20" fill="#fff" stroke="#DCE6F5" stroke-width="2"/>
+              <rect x="128" y="208" width="44" height="70" rx="10" fill="#2563EB"/>
+            </svg>
+            <span class="doctor-badge">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              متخصص ایمپلنت
+            </span>
+          </div>
+          <div class="doctor-info">
+            <h3>دکتر آرمان رادمنش</h3>
+            <span class="role">جراح ایمپلنت و پروتزهای دندانی</span>
+            <span class="exp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> ۱۲ سال تجربه بالینی</span>
+            <a href="#booking" class="btn btn-ghost">مشاهده پروفایل</a>
+          </div>
+        </article>
+
+        <article class="doctor-card reveal reveal-delay-1">
+          <div class="doctor-photo">
+            <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="پرتره دکتر نگار سلطانی">
+              <rect width="300" height="320" fill="#E6FBFD"/>
+              <circle cx="150" cy="120" r="58" fill="#F6CDB0"/>
+              <path d="M94 110c4-34 30-50 56-50s52 16 56 50c-10-10-26-14-56-14s-46 4-56 14Z" fill="#3B2A22"/>
+              <rect x="80" y="200" width="140" height="120" rx="20" fill="#fff" stroke="#D8F1F4" stroke-width="2"/>
+              <rect x="128" y="208" width="44" height="70" rx="10" fill="#06B6D4"/>
+            </svg>
+            <span class="doctor-badge">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              متخصص ارتودنسی
+            </span>
+          </div>
+          <div class="doctor-info">
+            <h3>دکتر نگار سلطانی</h3>
+            <span class="role">متخصص ارتودنسی و الاینر شفاف</span>
+            <span class="exp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> ۹ سال تجربه بالینی</span>
+            <a href="#booking" class="btn btn-ghost">مشاهده پروفایل</a>
+          </div>
+        </article>
+
+        <article class="doctor-card reveal reveal-delay-2">
+          <div class="doctor-photo">
+            <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="پرتره دکتر سامان کریمی">
+              <rect width="300" height="320" fill="#EAF2FF"/>
+              <circle cx="150" cy="120" r="58" fill="#EFC09A"/>
+              <path d="M92 116c0-30 26-54 58-54s58 24 58 54c-6-14-26-22-58-22s-52 8-58 22Z" fill="#1F2937"/>
+              <rect x="80" y="200" width="140" height="120" rx="20" fill="#fff" stroke="#DCE6F5" stroke-width="2"/>
+              <rect x="128" y="208" width="44" height="70" rx="10" fill="#2563EB"/>
+            </svg>
+            <span class="doctor-badge">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              متخصص زیبایی
+            </span>
+          </div>
+          <div class="doctor-info">
+            <h3>دکتر سامان کریمی</h3>
+            <span class="role">متخصص لمینت و دندانپزشکی زیبایی</span>
+            <span class="exp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> ۱۰ سال تجربه بالینی</span>
+            <a href="#booking" class="btn btn-ghost">مشاهده پروفایل</a>
+          </div>
+        </article>
+
+        <article class="doctor-card reveal reveal-delay-3">
+          <div class="doctor-photo">
+            <svg viewBox="0 0 300 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="پرتره دکتر هلیا محمدی">
+              <rect width="300" height="320" fill="#E6FBFD"/>
+              <circle cx="150" cy="120" r="58" fill="#F4C9A0"/>
+              <path d="M92 104c10-30 34-44 58-44s48 14 58 44c-8-8-30-16-58-16s-50 8-58 16Z" fill="#4B3324"/>
+              <rect x="80" y="200" width="140" height="120" rx="20" fill="#fff" stroke="#D8F1F4" stroke-width="2"/>
+              <rect x="128" y="208" width="44" height="70" rx="10" fill="#06B6D4"/>
+            </svg>
+            <span class="doctor-badge">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              متخصص اطفال
+            </span>
+          </div>
+          <div class="doctor-info">
+            <h3>دکتر هلیا محمدی</h3>
+            <span class="role">متخصص دندانپزشکی کودکان</span>
+            <span class="exp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> ۸ سال تجربه بالینی</span>
+            <a href="#booking" class="btn btn-ghost">مشاهده پروفایل</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== چرا ما ===================== -->
+  <section id="why-us" class="why-us section-pad">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 4 8 8 10 4-2 8-5 8-10V6l-8-4Z"/></svg>
+          چرا SmileCare؟
+        </span>
+        <h2 class="section-title">دلایلی که <span class="accent-text">بیماران به ما اعتماد می‌کنند</span></h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg></span>
+          <h3>تجهیزات مدرن</h3>
+          <p>رادیوگرافی دیجیتال، اسکنر سه‌بعدی و دستگاه‌های روز اروپایی</p>
+        </div>
+        <div class="why-card reveal reveal-delay-1">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg></span>
+          <h3>پزشکان متخصص</h3>
+          <p>تیمی از فارغ‌التحصیلان برتر با گواهینامه‌های بین‌المللی</p>
+        </div>
+        <div class="why-card reveal reveal-delay-2">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3c4.5 0 8 2.5 8 7 0 5-4 9-8 11-4-2-8-6-8-11 0-4.5 3.5-7 8-7Z"/></svg></span>
+          <h3>محیط آرام</h3>
+          <p>فضایی آسایش‌محور برای کاهش استرس و اضطراب دندانپزشکی</p>
+        </div>
+        <div class="why-card reveal reveal-delay-3">
+          <span class="why-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4 8.6 8.6 0 0 1-4-1L3 20l1.1-5.6a8.4 8.4 0 0 1 16.9-2.9Z"/></svg></span>
+          <h3>پشتیبانی کامل</h3>
+          <p>پیگیری مرحله‌به‌مرحله درمان و پاسخگویی شبانه‌روزی</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== آمار ===================== -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal">
+          <h3><span class="counter" data-target="8000">۰</span>+</h3>
+          <p>مراجعه‌کننده</p>
+        </div>
+        <div class="stat-item reveal reveal-delay-1">
+          <h3><span class="counter" data-target="15">۰</span></h3>
+          <p>سال سابقه</p>
+        </div>
+        <div class="stat-item reveal reveal-delay-2">
+          <h3><span class="counter" data-target="12">۰</span></h3>
+          <p>پزشک متخصص</p>
+        </div>
+        <div class="stat-item reveal reveal-delay-3">
+          <h3><span class="counter" data-target="98">۰</span>٪</h3>
+          <p>رضایت بیماران</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== نظرات بیماران ===================== -->
+  <section id="testimonials" class="section-pad testimonials">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4 8.6 8.6 0 0 1-4-1L3 20l1.1-5.6a8.4 8.4 0 0 1 16.9-2.9Z"/></svg>
+          نظرات بیماران
+        </span>
+        <h2 class="section-title">تجربه‌ای که <span class="accent-text">بیماران ما روایت می‌کنند</span></h2>
+      </div>
+
+      <div class="testi-track-wrap reveal">
+        <div class="testi-track" id="testiTrack">
+          <article class="testi-card">
+            <div class="testi-stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+            </div>
+            <p class="testi-text">«از لحظه ورود تا پایان درمان ایمپلنت، همه چیز با آرامش و توضیح کامل پیش رفت. نتیجه فوق‌العاده بود و دیگر از لبخندم خجالت نمی‌کشم.»</p>
+            <div class="testi-person">
+              <span class="testi-avatar">ف.ا</span>
+              <div><strong>فرناز احمدی</strong><span>درمان ایمپلنت</span></div>
+            </div>
+          </article>
+
+          <article class="testi-card">
+            <div class="testi-stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+            </div>
+            <p class="testi-text">«دوره ارتودنسی من با الاینر شفاف، خیلی راحت‌تر از چیزی بود که فکر می‌کردم. تیم پشتیبانی هر هفته پیگیری می‌کرد و من کاملاً در جریان روند درمان بودم.»</p>
+            <div class="testi-person">
+              <span class="testi-avatar">ر.م</span>
+              <div><strong>رضا مرادی</strong><span>ارتودنسی الاینر</span></div>
+            </div>
+          </article>
+
+          <article class="testi-card">
+            <div class="testi-stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+            </div>
+            <p class="testi-text">«لمینت دندان‌هایم طبیعی‌ترین نتیجه‌ای بود که می‌توانستم بخواهم. دکتر کریمی با دقت زیاد رنگ و فرم را با چهره‌ام هماهنگ کرد.»</p>
+            <div class="testi-person">
+              <span class="testi-avatar">س.ح</span>
+              <div><strong>سارا حسینی</strong><span>لمینت دندان</span></div>
+            </div>
+          </article>
+
+          <article class="testi-card">
+            <div class="testi-stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4Z"/></svg>
+            </div>
+            <p class="testi-text">«پسرم همیشه از دندانپزشکی می‌ترسید، اما دکتر محمدی با رفتار صبورانه‌اش، اولین تجربه واقعاً خوب او را ساخت.»</p>
+            <div class="testi-person">
+              <span class="testi-avatar">م.ک</span>
+              <div><strong>مریم کاظمی</strong><span>دندانپزشکی کودکان</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="testi-controls">
+          <button class="testi-arrow" id="testiNext" aria-label="نظر بعدی">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          </button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-arrow" id="testiPrev" aria-label="نظر قبلی">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== گالری ===================== -->
+  <section id="gallery" class="section-pad" style="background:var(--color-bg-soft)">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>
+          گالری کلینیک
+        </span>
+        <h2 class="section-title">نگاهی به <span class="accent-text">فضای SmileCare</span></h2>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item tall reveal" data-caption="اتاق درمان مجهز به تجهیزات دیجیتال">
+          <svg viewBox="0 0 300 460" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="460" fill="#DCEBFF"/><rect x="40" y="280" width="220" height="20" rx="10" fill="#9FB8DE"/><rect x="70" y="180" width="60" height="110" rx="20" fill="#2563EB"/><rect x="120" y="150" width="140" height="55" rx="20" fill="#3B82F6"/><circle cx="230" cy="120" r="22" fill="#fff" stroke="#9FB8DE" stroke-width="3"/></svg>
+          <div class="gallery-overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> اتاق درمان دیجیتال</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-1" data-caption="لابی پذیرش بیماران">
+          <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="220" fill="#E6FBFD"/><rect x="30" y="120" width="240" height="14" rx="7" fill="#9FE0E8"/><rect x="60" y="60" width="180" height="60" rx="16" fill="#fff" stroke="#B6E6EC" stroke-width="3"/><circle cx="90" cy="90" r="14" fill="#06B6D4"/></svg>
+          <div class="gallery-overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> لابی پذیرش</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-2" data-caption="اتاق مشاوره و طرح درمان">
+          <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="220" fill="#DCEBFF"/><rect x="50" y="70" width="200" height="100" rx="14" fill="#fff" stroke="#B7CDEF" stroke-width="3"/><rect x="70" y="90" width="60" height="60" rx="8" fill="#2563EB" opacity="0.85"/></svg>
+          <div class="gallery-overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> اتاق مشاوره</span></div>
+        </div>
+        <div class="gallery-item tall reveal reveal-delay-3" data-caption="یونیت تخصصی ایمپلنت">
+          <svg viewBox="0 0 300 460" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="460" fill="#E6FBFD"/><rect x="40" y="300" width="220" height="20" rx="10" fill="#B6E6EC"/><rect x="80" y="190" width="60" height="120" rx="20" fill="#06B6D4"/><rect x="130" y="160" width="140" height="55" rx="20" fill="#22D3EE"/><circle cx="100" cy="240" r="16" fill="#fff"/></svg>
+          <div class="gallery-overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> یونیت ایمپلنت</span></div>
+        </div>
+        <div class="gallery-item reveal" data-caption="استریلیزاسیون و کنترل عفونت">
+          <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="220" fill="#DCEBFF"/><rect x="60" y="60" width="180" height="100" rx="14" fill="#fff" stroke="#B7CDEF" stroke-width="3"/><circle cx="150" cy="110" r="30" fill="#3B82F6" opacity="0.8"/></svg>
+          <div class="gallery-overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> اتاق استریلیزاسیون</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-1" data-caption="فضای استراحت بیماران">
+          <svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg"><rect width="300" height="220" fill="#E6FBFD"/><rect x="40" y="100" width="220" height="60" rx="20" fill="#fff" stroke="#B6E6EC" stroke-width="3"/><rect x="60" y="60" width="60" height="50" rx="14" fill="#22D3EE" opacity="0.7"/></svg>
+          <div class="gallery-overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg> فضای استراحت</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightboxClose" aria-label="بستن">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <button class="lightbox-nav prev" id="lightboxPrev" aria-label="تصویر قبلی">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button class="lightbox-nav next" id="lightboxNext" aria-label="تصویر بعدی">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+      <div class="lightbox-frame" id="lightboxFrame"></div>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ===================== تعرفه‌ها ===================== -->
+  <section id="pricing" class="section-pad">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          تعرفه‌ها
+        </span>
+        <h2 class="section-title">پکیج‌های درمانی <span class="accent-text">شفاف و منصفانه</span></h2>
+        <p class="section-desc">قیمت‌های زیر تقریبی هستند و قیمت نهایی پس از معاینه و طرح درمان دقیق تعیین می‌شود.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card reveal">
+          <h3>پلان پایه</h3>
+          <p class="price-desc">معاینه، جرم‌گیری و مراقبت‌های پیشگیرانه</p>
+          <div class="price-amount">۹۵۰<span>هزار تومان</span></div>
+          <ul class="price-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> معاینه و رادیوگرافی</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> جرم‌گیری کامل</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> فلوراید تراپی</li>
+          </ul>
+          <a href="#booking" class="btn btn-ghost btn-block">انتخاب پلان</a>
+        </div>
+
+        <div class="price-card featured reveal reveal-delay-1">
+          <span class="price-tag">پیشنهاد ویژه</span>
+          <h3>پلان زیبایی</h3>
+          <p class="price-desc">لمینت یا کامپوزیت با مشاوره طراحی لبخند</p>
+          <div class="price-amount">۴٬۲۰۰<span>هزار تومان</span></div>
+          <ul class="price-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> طراحی دیجیتال لبخند</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> لمینت یا کامپوزیت ۶ واحد</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> سفید کردن دندان رایگان</li>
+          </ul>
+          <a href="#booking" class="btn btn-ghost btn-block">انتخاب پلان</a>
+        </div>
+
+        <div class="price-card reveal reveal-delay-2">
+          <h3>پلان ایمپلنت</h3>
+          <p class="price-desc">جراحی ایمپلنت همراه با پروتز نهایی</p>
+          <div class="price-amount">۱۲٬۵۰۰<span>هزار تومان</span></div>
+          <ul class="price-list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> جراحی و کاشت ایمپلنت</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> ابوتمنت و کراون نهایی</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m20 6-11 11-5-5"/></svg> پیگیری ۲ ساله رایگان</li>
+          </ul>
+          <a href="#booking" class="btn btn-ghost btn-block">انتخاب پلان</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA نهایی ===================== -->
+  <section class="section-pad" style="padding-top:0">
+    <div class="final-cta reveal">
+      <h2>آماده‌اید لبخند رویایی‌تان را بسازید؟</h2>
+      <p>همین امروز با تیم SmileCare مشاوره رایگان بگیرید و اولین قدم را برای لبخندی سالم‌تر بردارید.</p>
+      <div class="final-cta-actions">
+        <a href="#booking" class="btn btn-ghost" data-ripple>رزرو نوبت رایگان</a>
+        <a href="tel:+982112345678" class="btn btn-primary" data-ripple style="background:rgba(255,255,255,0.15);box-shadow:none">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 3a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c1 .3 2 .5 3 .7a2 2 0 0 1 1.7 2Z"/></svg>
+          تماس مستقیم
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== تماس + فرم رزرو ===================== -->
+  <section id="contact" class="contact-section section-pad">
+    <div class="container contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          تماس با ما
+        </span>
+        <h2 class="section-title">همین حالا با ما <span class="accent-text">در ارتباط باشید</span></h2>
+        <p class="section-desc">تیم پذیرش SmileCare آماده پاسخگویی به سؤالات شما و هماهنگی نوبت‌دهی است.</p>
+
+        <div class="contact-info-list">
+          <div class="contact-info-item">
+            <span class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div><h4>آدرس کلینیک</h4><p>تهران، خیابان ولیعصر، نرسیده به میدان ونک، پلاک ۱۲۴</p></div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 3a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c1 .3 2 .5 3 .7a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <div><h4>تلفن تماس</h4><p>۰۲۱-۱۲۳۴۵۶۷۸</p></div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <div><h4>ایمیل</h4><p>info@smilecare-clinic.example</p></div>
+          </div>
+          <div class="contact-info-item">
+            <span class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></span>
+            <div><h4>ساعات کاری</h4><p>شنبه تا چهارشنبه: ۹ تا ۲۱ | پنجشنبه: ۹ تا ۱۸</p></div>
+          </div>
+        </div>
+
+        <div class="social-row">
+          <a href="https://instagram.com" class="social-link" aria-label="اینستاگرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://t.me" class="social-link" aria-label="تلگرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-20 9 7 2 2 7 4-5 5 3Z"/></svg></a>
+          <a href="https://wa.me" class="social-link" aria-label="واتس‌اپ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4 8.6 8.6 0 0 1-4-1L3 20l1.1-5.6a8.4 8.4 0 0 1 16.9-2.9Z"/></svg></a>
+          <a href="https://linkedin.com" class="social-link" aria-label="لینکدین"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-3a2 2 0 0 1 4 0v3M12 13v3"/></svg></a>
+        </div>
+      </div>
+
+      <form class="booking-form reveal reveal-delay-1" id="bookingForm" novalidate>
+        <h3 id="booking" style="font-size:1.3rem;font-weight:800;margin-bottom:24px;">فرم رزرو نوبت آنلاین</h3>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fullName">نام و نام خانوادگی</label>
+            <input type="text" id="fullName" name="fullName" placeholder="مثلاً علی محمدی" autocomplete="name" required />
+            <span class="form-error" id="err-fullName"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">شماره تماس</label>
+            <input type="tel" id="phone" name="phone" placeholder="۰۹۱۲ ۰۰۰ ۰۰۰۰" autocomplete="tel" required />
+            <span class="form-error" id="err-phone"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="service">نوع خدمات</label>
+            <select id="service" name="service" required>
+              <option value="" selected disabled>انتخاب کنید</option>
+              <option value="implant">ایمپلنت دندان</option>
+              <option value="ortho">ارتودنسی</option>
+              <option value="laminate">لمینت دندان</option>
+              <option value="composite">کامپوزیت</option>
+              <option value="cleaning">جرم‌گیری</option>
+              <option value="whitening">سفید کردن دندان</option>
+            </select>
+            <span class="form-error" id="err-service"></span>
+          </div>
+          <div class="form-group">
+            <label for="date">تاریخ مدنظر</label>
+            <input type="date" id="date" name="date" required />
+            <span class="form-error" id="err-date"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="time">ساعت مدنظر</label>
+            <input type="time" id="time" name="time" required />
+            <span class="form-error" id="err-time"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone2" style="opacity:0">—</label>
+            <div style="height:50px"></div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">توضیحات (اختیاری)</label>
+          <textarea id="notes" name="notes" placeholder="توضیح کوتاهی درباره وضعیت دندان یا سؤال شما…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block" data-ripple>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/></svg>
+          ثبت درخواست
+        </button>
+
+        <div class="form-success" id="formSuccess">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+          درخواست شما با موفقیت ثبت شد. به‌زودی با شما تماس می‌گیریم.
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== Footer ===================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="24" fill="#2563EB"/>
+              <path d="M11 22c3 9 8.5 13 13 13s10-4 13-13" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/>
+            </svg>
+          </span>
+          SmileCare
+        </a>
+        <p>کلینیک دندانپزشکی لوکس با تمرکز بر کیفیت درمان، تجربه بیمار و نتایج پایدار. لبخند سالم، اعتماد به نفس بیشتر.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com" aria-label="اینستاگرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="https://t.me" aria-label="تلگرام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-20 9 7 2 2 7 4-5 5 3Z"/></svg></a>
+          <a href="https://wa.me" aria-label="واتس‌اپ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-8.4 8.4 8.6 8.6 0 0 1-4-1L3 20l1.1-5.6a8.4 8.4 0 0 1 16.9-2.9Z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>دسترسی سریع</h4>
+        <ul>
+          <li><a href="#home">صفحه اصلی</a></li>
+          <li><a href="#services">خدمات</a></li>
+          <li><a href="#doctors">پزشکان</a></li>
+          <li><a href="#gallery">گالری</a></li>
+          <li><a href="#pricing">تعرفه‌ها</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>ساعات کاری</h4>
+        <ul class="footer-hours">
+          <li><span>شنبه تا چهارشنبه</span><span>۹ - ۲۱</span></li>
+          <li><span>پنجشنبه</span><span>۹ - ۱۸</span></li>
+          <li><span>جمعه</span><span>تعطیل</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>موقعیت ما</h4>
+        <div class="footer-map" aria-hidden="true">
+          <svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg">
+            <rect width="300" height="160" fill="#1E293B"/>
+            <path d="M0 100 Q80 60 150 90 T300 70" stroke="#334155" stroke-width="10" fill="none"/>
+            <path d="M30 0 L60 160" stroke="#334155" stroke-width="6"/>
+            <circle cx="150" cy="85" r="9" fill="#06B6D4"/>
+            <circle cx="150" cy="85" r="15" fill="#06B6D4" opacity="0.3"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 SmileCare Dental Clinic — تمامی حقوق محفوظ است.</span>
+      <span class="credit">طراحی و توسعه توسط علی خسروی <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7-5.2-9.5-9.6C.7 7.8 2.6 4 6.3 4c2.1 0 3.4 1 4.7 2.6C12.3 5 13.6 4 15.7 4 19.4 4 21.3 7.8 19.5 11.4 17 15.8 12 21 12 21Z"/></svg></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== Back To Top ===================== -->
+<button class="back-to-top" id="backToTop" aria-label="بازگشت به بالا">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
